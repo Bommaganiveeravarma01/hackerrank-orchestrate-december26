@@ -1,0 +1,12 @@
+/.ad-media/
+__pycache__/
+*.py[cod]
+/log.txt
+/output.csv
+/code.zip
+/agent-trace/
+/agent-trace.zip
+/chat_transcript.zip
+/submission-stage/
+/code/evaluation/scored_traces.jsonl
+/code/evaluation/failed-run/

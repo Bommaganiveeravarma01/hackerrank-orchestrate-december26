@@ -1,0 +1,7 @@
+# Tested with Python 3.11, CPU inference
+numpy==2.4.6
+onnxruntime==1.32.0
+opencv-python==5.1.0.95
+Pillow==13.0.0
+rapidocr-onnxruntime==1.4.4
+tokenizers==0.23.3
